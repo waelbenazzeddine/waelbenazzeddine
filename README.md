@@ -17,8 +17,8 @@
 </p>
 
 <p align="center">
-  I've particularly enjoyed convex optimization and advanced regression at ENSAI.<br>
-  I would like to understand how we can interpret complex models beyond their predictions.
+  Understanding complex models beyond their predictions is no longer optional.<br>
+  I want to work on interpretability before we lose control of the systems we build.
 </p>
 
 <p align="center">
