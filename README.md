@@ -77,5 +77,5 @@ A group project in R using PISA 2022 data on over 295,000 students in 37 OECD co
 <h2 align="center">GitHub activity</h2>
 
 <p align="center">
-  <img src="assets/github-metrics.svg" alt="GitHub activity, contribution calendar and repository languages" width="100%">
+  <img src="assets/github-metrics.svg" alt="GitHub activity, isometric contribution calendar and public repository languages" width="540">
 </p>
