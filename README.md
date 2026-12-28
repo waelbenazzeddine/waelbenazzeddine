@@ -11,23 +11,19 @@
 </p>
 
 <p align="center">
-  I'm in my second year of the statistics and data science engineering programme at ENSAI,<br>
-  following the ATPA research track in advanced statistical learning.<br>
-  I ranked 2nd out of 106 students in my first year.
+  <em>Understanding complex models beyond their predictions is no longer optional.<br>
+  I want to work on interpretability before we lose control of the systems we build.</em>
 </p>
 
 <p align="center">
-  Understanding complex models beyond their predictions is no longer optional.<br>
-  I want to work on interpretability before we lose control of the systems we build.
+  I'm a second-year statistics and data science engineering student at ENSAI,<br>
+  following the ATPA research track in advanced statistical learning (ranked 2nd out of 106 in my first year).<br>
+  From January to May 2027, I'll be at the University of Hong Kong<br>
+  to study deep learning, computer vision and parallel computing.
 </p>
 
 <p align="center">
-  I'll be at the University of Hong Kong from January to May 2027,<br>
-  where I plan to study deep learning, computer vision and parallel computing.
-</p>
-
-<p align="center">
-  I'm looking for a research or machine learning internship lasting 8 to 10 weeks between June and August 2027.<br>
+  I'm looking for an 8 to 10-week research or machine learning internship between June and August 2027.<br>
   <a href="https://www.linkedin.com/in/wael-benazzeddine/">LinkedIn</a>
 </p>
 
@@ -37,15 +33,15 @@
 
 ### [Taharri](https://github.com/waelbenazzeddine/taharri)
 
-I built Taharri to study how missed zakat can be estimated when historical financial records are incomplete. It separates confirmed observations from assumptions, compares scenarios and computes conditional bounds. The application is written in TypeScript and runs offline. Its calculation policy awaits independent scholarly review.
-
-### Unspoil
-
-I originally built Unspoil to work through exam papers without seeing the answers in the PDF. I'm planning a rebuild around AI-assisted analysis of past exams and more personalised revision.
+I built Taharri to estimate missed zakat when historical financial records are incomplete. Rather than hiding uncertainty behind a single output, it separates confirmed observations from assumptions, compares scenarios and computes conditional bounds. Built in TypeScript as an offline-first application; its calculation policy is awaiting independent scholarly review.
 
 ### Educational inequality in OECD countries
 
-A group project in R using PISA 2022 data on over 295,000 students in 37 OECD countries. We studied the mathematics performance gap across socioeconomic quartiles and used variance decomposition, PCA and hierarchical clustering to compare education systems.
+A group project in R analyzing PISA 2022 data across more than 295,000 students in 37 OECD countries. To look past headline test scores, we studied mathematics performance gaps across socioeconomic quartiles and used variance decomposition, PCA and hierarchical clustering to compare national education systems.
+
+### Unspoil
+
+A lightweight tool originally built to work through past exam papers without exposing the solutions in the PDF. I'm planning a rebuild focused on AI-assisted analysis of past papers and more personalized revision.
 
 <br>
 
