@@ -28,7 +28,9 @@
 
 <p align="center">
   I'm looking for a research or machine learning internship lasting 8 to 10 weeks between June and August 2027.<br>
-  <a href="https://www.linkedin.com/in/wael-benazzeddine/">LinkedIn</a>
+  <br>
+  <br>
+  <a href="https://www.linkedin.com/in/wael-benazzeddine/">My LinkedIn 🙌</a>
 </p>
 
 <br>
