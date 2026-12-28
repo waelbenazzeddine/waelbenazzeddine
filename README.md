@@ -37,7 +37,7 @@
 
 ### [Taharri](https://github.com/waelbenazzeddine/taharri)
 
-I built Taharri to study how missed zakat can be estimated when historical financial records are incomplete. It separates confirmed observations from assumptions, compares scenarios and computes conditional bounds. The application is written in TypeScript and runs offline. Its calculation policy awaits independent scholarly review.
+I built Taharri to study how missed zakat can be estimated when historical financial records are incomplete. It separates confirmed observations from assumptions, compares scenarios and computes conditional bounds. Its calculation policy awaits independent scholarly review.
 
 ### Unspoil
 
