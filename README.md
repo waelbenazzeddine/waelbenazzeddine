@@ -1,16 +1,13 @@
-## Hi there 👋
+<p>
+  <img src="assets/eclipse.webp" alt="Sunlight visible at the edge of a celestial body against a dark sky" width="100%">
+</p>
 
-<!--
-**waelbenazzeddine/waelbenazzeddine** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1>Wael Benazzeddine</h1>
 
-Here are some ideas to get you started:
+<img src="assets/orbit.gif" alt="An original animation of a Keplerian orbit" align="right" width="37%">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a second-year engineering student at ENSAI, in the Advanced Statistical Learning research track. I'm especially interested in model interpretability and the mathematics behind machine learning.
+
+In spring 2027, I'll be studying at the University of Hong Kong, focusing on deep learning and high-performance computing.
+
+I'm looking for a research or machine learning internship for summer 2027.
